@@ -32,7 +32,7 @@ class SayoView : public CCNode {
         CCPoint v[24];
         for (int i = 0; i < 24; i++) {
             float a = i * 6.2831853f / 24.f;
-            v[i] = {cx + r * std::cos(a), cy + r * std::sin(a)};
+            v[i] = CCPoint(cx + r * std::cos(a), cy + r * std::sin(a));
         }
         m_draw->drawPolygon(v, 24, {1, 1, 1, 0.f}, 0.5f, {1, 1, 1, 0.9f});
     }
@@ -103,8 +103,8 @@ public:
 };
 
 class $modify(PlayLayer) {
-    bool init(GJGameLevel* level, bool useReplay, bool dontCreateObjects) {
-        if (!PlayLayer::init(level, useReplay, dontCreateObjects)) return false;
+    bool init(GJGameLevel* level, bool dontCreateObjects) {
+        if (!PlayLayer::init(level, dontCreateObjects)) return false;
         auto mod = Mod::get();
         if (!mod->getSettingValue<bool>("enabled") || !m_uiLayer) return true;
 
