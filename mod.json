@@ -1,0 +1,15 @@
+{
+  "geode": "6.1.0",
+  "gd": { "android": "2.2091", "win": "2.2081" },
+  "version": "v1.2.0",
+  "id": "adrixnj12.sayo-input-view",
+  "name": "Sayo Input View",
+  "developer": "adrixnj12",
+  "description": "Input view estilo Sayo Device, transparente con lineas blancas.",
+  "settings": {
+    "enabled": { "type": "bool", "name": "Activar", "default": true },
+    "scale": { "type": "float", "name": "Tamano", "default": 1.0, "min": 0.5, "max": 2.0 },
+    "pos-x": { "type": "float", "name": "Posicion X (%)", "default": 3.0, "min": 0.0, "max": 100.0 },
+    "pos-y": { "type": "float", "name": "Posicion Y (%)", "default": 4.0, "min": 0.0, "max": 100.0 }
+  }
+}
